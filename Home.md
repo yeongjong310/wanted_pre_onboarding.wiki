@@ -42,8 +42,8 @@ Memo problems that occurred While working on this project!
 
 > 좌 / 우 버튼: 무 ||| 현재,이전, 다음 총 3개의 슬라이드 가시 ||| height: 183 으로 고정 desktop에 비해 줄어듬 ||| 카드 하단으로 이동
 
-![모바일화면크기](https://user-images.githubusercontent.com/39623897/150270843-70056427-be18-4ef0-944a-8f16e3ca2e59.gif)
-> 데스크탑과 달리 이미지 크기가 줄어들며 가운데에 고정됨, 이전(다음) 슬라이드를 보면 고정되어 있음
+![모바일화면크기](https://user-images.githubusercontent.com/39623897/150270996-2ca71014-240b-4846-a7c7-22540e7d52a2.gif)
+> 데스크탑과 달리 이미지 크기가 줄어들며 가운데에 고정됨, 이전(다음) 슬라이드를 보면 화면 차지 비율 고정
 
 
 
