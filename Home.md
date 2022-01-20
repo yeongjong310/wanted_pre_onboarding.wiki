@@ -34,15 +34,13 @@ Memo problems that occurred While working on this project!
 ![카드](https://user-images.githubusercontent.com/39623897/150264651-5d8358be-2aba-4dac-9d3c-15a5cecdda39.gif)
 > 카드는 이미지가 가운데로 이동하면 서서히 보이기 시작하며, 서서히 사라집니다.
 
+![스와이프](https://user-images.githubusercontent.com/39623897/150270302-d66074d4-223c-4df3-973b-668f93d7da80.gif)
+> 스와이프는 일정 임계값 만큼 드래그해야 다음 슬라이드로 넘어감
+
 #### 2.2 슬라이드 기본 (max 1199) - 태블릿, 모바일
 <img width="1147" alt="스크린샷 2022-01-20 오후 12 49 32" src="https://user-images.githubusercontent.com/39623897/150269976-fc0850ad-a582-4feb-bbc7-2e71ff8d3a8e.png">   
 
 > 좌 / 우 버튼: 무 ||| 현재,이전, 다음 총 3개의 슬라이드 가시 ||| height: 183 으로 고정 desktop에 비해 줄어듬 ||| 카드 하단으로 이동
-
-![스와이프](https://user-images.githubusercontent.com/39623897/150270302-d66074d4-223c-4df3-973b-668f93d7da80.gif)
-> 스와이프는 일정 임계값 만큼 드래그해야 다음 슬라이드로 넘어감
-
-
 
 
 
