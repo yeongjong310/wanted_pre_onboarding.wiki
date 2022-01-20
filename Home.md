@@ -8,3 +8,7 @@ Memo problems that occurred While working on this project!
 요구사항:
 - [x] 강의 듣기
 - [x] 강의 듣기
+- [x] 강의 듣기
+- [x] 강의 듣기
+- [x] 강의 듣기
+- [x] 강의 듣기
