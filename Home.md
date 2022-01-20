@@ -4,7 +4,8 @@ Memo problems that occurred While working on this project!
 
 
 # 원티드 프리온보딩 코스 사전 과제
-
+## 기술스텍
+create-react-app, typescript, styled-component
 ## 요구사항
 - [x] 상단 GNB(Global Navigation Bar)
     - 마크업 작업(HTML, CSS)
